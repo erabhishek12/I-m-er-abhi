@@ -463,3 +463,33 @@ main {
     transition-duration: 0.01ms;
   }
 }
+
+/* ---------- universal pop-out characters (pf-pop.js) --------------------
+   Every rectangular card/panel/tile gets a chibi that springs out on
+   hover/focus. .pf-pop-in = clipped hosts keep the character inside. */
+.pf-pop {
+  position: absolute;
+  right: 5%;
+  bottom: -9%;
+  width: clamp(64px, 27%, 128px);
+  z-index: 6;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(26%, 22%) rotate(11deg) scale(0.6);
+  transform-origin: 80% 95%;
+  transition: transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.28s ease;
+  filter: drop-shadow(0 12px 18px rgba(28, 23, 19, 0.28));
+}
+.pf-pop-in { bottom: 3%; right: 3%; width: clamp(54px, 24%, 100px); }
+.pf-pop-host:hover > .pf-pop,
+.pf-pop-host:focus > .pf-pop,
+.pf-pop-host:focus-within > .pf-pop {
+  opacity: 1;
+  transform: translate(0, 0) rotate(-4deg) scale(1);
+}
+@media (hover: none) {
+  .pf-pop { opacity: 0.88; transform: translate(0, 0) rotate(-4deg) scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pf-pop { transition-duration: 0.01ms; }
+}

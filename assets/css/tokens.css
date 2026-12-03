@@ -109,7 +109,7 @@
   --success: #2f7d4f;
   --danger: #b3261e;
 
-  --steam: rgba(122, 92, 72, 0.42);
+  --steam: rgba(151, 111, 84, 0.62);
   --overlay-scrim: rgba(244, 239, 228, 0.82);
   --noise-opacity: 0.035;
   color-scheme: light;
@@ -140,7 +140,7 @@
   --success: #4ade80;
   --danger: #ff4d3d;
 
-  --steam: rgba(255, 255, 255, 0.72);
+  --steam: rgba(255, 255, 255, 0.9);
   --overlay-scrim: rgba(10, 8, 6, 0.78);
   --noise-opacity: 0.05;
   color-scheme: dark;
